@@ -35,7 +35,7 @@ function Navbar(){
                     <Link to='/'> Home </Link>
                     <Link to='/bookErrand'> Book Errand </Link>
                     <Link to='/yourErrands'> Your Errands </Link>
-                    <section>
+                    <span>
                         { loggedIn ?
                             (
                                 <span  onClick={Logout}>
@@ -48,7 +48,7 @@ function Navbar(){
                                 </span>                     
                             )
                         }
-                    </section>
+                    </span>
                 </div>
             </nav>
     )
